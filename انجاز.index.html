@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة إنجاز المقبل للمقاولات العامة | عظم وتشطيب على المفتاح</title>
+    <!-- خطوط جوجل -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #0f2b46; /* أزرق فاخر للمقاولات */
+            --secondary-color: #d4af37; /* ذهبي يعكس الجودة */
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        /* الهيدر والبار العلوي */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: 900;
+        }
+
+        /* القسم الرئيسي (البانر) */
+        .hero-section {
+            background: linear-gradient(rgba(15, 43, 70, 0.85), rgba(15, 43, 70, 0.85)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1200') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero-section h2 {
+            font-size: 32px;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+
+        .hero-section p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        .badge {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        /* قسم الخدمات */
+        .services-section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .services-section h3 {
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+            position: relative;
+        }
+
+        .services-section h3::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            margin: 10px auto 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--light-bg);
+            padding: 40px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-color);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--secondary-color);
+        }
+
+        .service-card i {
+            font-size: 45px;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .service-card h4 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        /* قسم أرقام التواصل وأزرار الحركة */
+        .cta-section {
+            background-color: var(--light-bg);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .cta-section h3 {
+            font-size: 26px;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+        }
+
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn-call {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-call:hover {
+            background-color: #163e64;
+        }
+
+        .btn-whatsapp {
+            background-color: #25d366;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+        }
+
+        /* الفوتر */
+        footer {
+            background-color: var(--primary-color);
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        /* تحسينات للشاشات الصغيرة */
+        @media (max-width: 600px) {
+            .hero-section h2 { font-size: 26px; }
+            .hero-section p { font-size: 16px; }
+            .services-section h3 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <h1>شركة إنجاز المقبل للمقاولات العامة</h1>
+    </header>
+
+    <!-- البانر الرئيسي -->
+    <section class="hero-section">
+        <span class="badge"><i class="fa-solid fa-user-tie"></i> تحت إشراف هندسي متكامل</span>
+        <h2>نبني لك مستقبلك بدقة وإتقان</h2>
+        <p>نلتزم بأعلى معايير الجودة والمواصفات الهندسية في تنفيذ مشاريعكم، من الحفر وحتى تسليم المفتاح.</p>
+        <div class="btn-container" style="max-width: 250px;">
+            <a href="tel:0530929459" class="btn btn-call"><i class="fa-solid fa-phone"></i> اتصل بنا الآن</a>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section class="services-section">
+        <h3>خدماتنا الرئيسية</h3>
+        <div class="services-grid">
+            <!-- الخدمة الأولى -->
+            <div class="service-card">
+                <i class="fa-solid fa-trowel-bricks"></i>
+                <h4>1. مقاولات عظم</h4>
+                <p>تنفيذ كافة أعمال العظم والخرسانات والمباني السكنية والتجارية بدقة متناهية وحسب المخططات الهندسية المعتمدة.</p>
+            </div>
+            <!-- الخدمة الثانية -->
+            <div class="service-card">
+                <i class="fa-solid fa-key"></i>
+                <h4>2. مقاولات تشطيب على المفتاح</h4>
+                <p>نستلم مشروعك عظم ونسلمك إياه جاهزاً للسكن (على المفتاح) بأرقى وأجود خامات التشطيب والديكورات الحديثة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل السريع -->
+    <section class="cta-section">
+        <h3>لطلب تسعيرة أو للاستفسار، تواصل معنا مباشرة</h3>
+        <div class="btn-container">
+            <!-- رابط الاتصال المباشر -->
+            <a href="tel:0530929459" class="btn btn-call">
+                <i class="fa-solid fa-phone-flip"></i> إتصال تلفوني: 0530929459
+            </a>
+            <!-- رابط الواتساب المباشر -->
+            <a href="https://wa.me/966530929459" target="_blank" class="btn btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> تواصل عبر الواتساب
+            </a>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>جميع الحقوق محفوظة © شركة إنجاز المقبل للمقاولات العامة</p>
+    </footer>
+
+</body>
+</html>
